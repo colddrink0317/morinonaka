@@ -1,0 +1,55 @@
+# Visual Studio 編譯產物
+x64/
+Debug/
+Release/
+*.exe
+*.obj
+*.pdb
+*.ilk
+*.log
+*.tlog/
+*.lastbuildstate
+*.idb
+*.opendb
+*.vcxproj.user
+*.suo
+*.user
+*.userosscache
+*.sln.docstates
+
+# 編譯輸出目錄
+[Bb]in/
+[Oo]bj/
+[Oo]ut/
+
+# Visual Studio 快取
+.vs/
+*.VC.db
+*.VC.opendb
+
+# 專案特定檔案
+*.vcxproj.user
+*.vcxproj.filters.user
+
+# 系統檔案
+Thumbs.db
+ehthumbs.db
+Desktop.ini
+
+# 日誌檔案
+*.log
+
+# 臨時檔案
+*.tmp
+*.temp
+
+# 音訊和圖像快取
+*.wav.tmp
+*.png.tmp
+
+# 備份檔案
+*~
+*.bak
+*.backup
+
+

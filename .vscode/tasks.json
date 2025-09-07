@@ -1,0 +1,48 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "label": "Run Game",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "Start-Process '${workspaceFolder}/x64/Debug/GameSample01.exe' -WindowStyle Normal"
+            ],
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            },
+            "presentation": {
+                "echo": true,
+                "reveal": "never",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "problemMatcher": [],
+            "detail": "運行遊戲執行檔"
+        },
+        {
+            "label": "Build and Run Game",
+            "type": "shell",
+            "command": "powershell",
+            "args": [
+                "-Command",
+                "msbuild GameSample01.sln /p:Configuration=Debug /p:Platform=x64; if ($LASTEXITCODE -eq 0) { Start-Process '${workspaceFolder}/x64/Debug/GameSample01.exe' -WindowStyle Normal }"
+            ],
+            "group": "build",
+            "presentation": {
+                "echo": true,
+                "reveal": "always",
+                "focus": false,
+                "panel": "shared",
+                "showReuseMessage": true,
+                "clear": false
+            },
+            "problemMatcher": [],
+            "detail": "編譯並運行遊戲"
+        }
+    ]
+}
